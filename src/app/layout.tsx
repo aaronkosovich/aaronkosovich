@@ -3,7 +3,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
-import ThemeToggle from "../app/components/ThemeToggle";
 import Navbar from "../app/components/Navbar";
 
 const geistSans = localFont({
@@ -33,34 +32,28 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="theme-light">
-      <head>
-      </head>
+    <html lang="en">
+      <head />
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-text transition-colors duration-300`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         {/* Header */}
-        <header className="flex justify-between items-center p-4 bg-gray-900 text-white">
+        <header className="flex justify-between items-center p-4">
           <Navbar />
         </header>
 
-        
         {/* Main Content */}
         <main className="flex-1 container mx-auto px-4 py-8">
-          {/* Theme Toggle */}
-          {/* <ThemeToggle /> */}
-
           {children}
         </main>
 
         {/* Footer */}
-        <footer className="bg-gray-800 text-white py-4">
+        <footer className="py-4">
           <div className="container mx-auto text-center">
-            <ThemeToggle /> {/* Not appearing */}
             <p>
-            <a href={homeLink} className="text-blue-500 underline">
-            Home
-            </a>
+              <a href="/" className="text-blue-500 underline">
+                Home
+              </a>
             </p>
           </div>
         </footer>

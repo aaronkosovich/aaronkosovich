@@ -2,16 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Dark Theme Colors */
-.theme-dark {
-  --color-primary: #90cdf4;
-  --color-secondary: #e2e8f0;
-  --color-background: #1a222c;
-  --color-surface: #2d3748;
-  --color-text: #f7fafc;
-  --color-border: #4a5568;
-}
-
+/* Reset and basic styles */
 html, body {
   height: 100%;
   margin: 0;
@@ -21,9 +12,9 @@ html, body {
 
 body {
   font-family: var(--font-geist-sans);
-  background-color: var(--color-background);
-  color: var(--color-text);
-  transition: background-color 1.3s ease, color 1.3s ease;
+  /* background-color: #1a222c;
+  color: #f7fafc; */
+  /* transition: background-color 1.3s ease, color 1.3s ease; */
   flex: 1;
 }
 

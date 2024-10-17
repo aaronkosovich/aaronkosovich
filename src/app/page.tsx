@@ -48,11 +48,6 @@ export default function Home() {
           className='rounded-lg'
         />
       </main>
-
-      {/* This is being overridden by the footer in layout.tsx */}
-      {/* <footer className="w-full py-4 text-center bg-gray-800 text-white">
-        <p>Contact me at: aaron.kosovich@gmail.com</p>
-      </footer> */}
     </div>
   );
 }
