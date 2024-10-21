@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   description: "The personal website of Aaron Kosovich.",
 };
 
-const homeLink = "./"
+// const homeLink = "./"
 
 export default function RootLayout({
   children,
@@ -51,9 +51,10 @@ export default function RootLayout({
         <footer className="py-4">
           <div className="container mx-auto text-center">
             <p>
-              <a href="/" className="text-blue-500 underline">
-                Home
-              </a>
+              <a href="/" className="text-blue-500 underline">Home</a>
+            </p>
+            <p>
+              <a href="mailto:aaron.kosovich@gmail.com">Contact</a>
             </p>
           </div>
         </footer>
