@@ -26,7 +26,7 @@ export default function Projects() {
         <h1 className="text-4xl font-bold text-blue-600">Projects</h1>
         <br />
         <p className="mt-4 text-lg">
-          I've programed economic models for a lot of different projects and areas.
+          I've programmed economic models for a lot of different projects and areas.
         </p>
         <br />
         {sortedProjects.map((project, index) => (
