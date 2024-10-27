@@ -11,11 +11,11 @@ export default function Experience() {
         <br></br>
         <p>That was almost three years ago, and having got myself back to a comfortable position, I’ve decided to have another go.</p>
         <br></br>
-        <p>But things feel different this time. As it turns out, I did learn a lot. Just not in the moment. All the learning came in the period between then and now, in ways that I couldn’t see at the time, but are undeniably traceable back to that experience.</p>
+        <p>But things feel different this time. As it turns out, I did learn a lot. Just not instantaneously. All the learning accumulated in the period between then and now, in ways that I couldn’t see at the time, but can undeniably be traced back to that experience.</p>
         <br></br>
         <p>Failure does teach, just not in the moment like people often tell you. More generally, you don’t learn from an experience itself; you learn from the perspective that experience gives you in the months and years that follow.</p>
         <br></br>
-        <p>This helps to understand why we value many of the things we do. The first that come to mind are the benefits of a quality education, traveling to new places, and the outsized returns on persistent effort.</p>
+        <p>This helps to understand why we value experience so highly. The first examples that come to mind are the benefits of a quality education, traveling to new places, and the outsized returns on persistent effort.</p>
       </div>
     );
 }
