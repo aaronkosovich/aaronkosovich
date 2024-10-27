@@ -58,7 +58,9 @@ h1 {
   margin-bottom: 1rem;
 }
 
-.essay-padding {
-  padding-right: 16rem;
-  padding-left: 2rem;
+@media (min-width: 1024px) {
+  .essay-padding {
+    padding-right: 16rem;
+    padding-left: 2rem;
+  }
 }
