@@ -9,6 +9,7 @@ export default function Home() {
   const tumLink = "https://www.tum.de/en/"
   const nextJsLink = "https://nextjs.org"
   const shadcnLink = "https://ui.shadcn.com"
+  const reschematicLink = "https://www.reschematic.com"
 
   return (
     <div>
@@ -37,6 +38,15 @@ export default function Home() {
           <a href={shadcnLink} target="_blank" className="text-blue-500 underline">
             <b>shadcn</b>
           </a>{' '} components, and will add more content to it over time.
+
+          <br></br>
+          <br></br>
+
+          Currently building {' '}
+          <a href={reschematicLink} target="_blank" className="text-blue-500 underline">
+            <b>Reschematic</b>
+          </a>
+          .
         </p>
         <br></br>
         <br></br>

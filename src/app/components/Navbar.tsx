@@ -5,10 +5,9 @@ import Link from 'next/link';
 import clsx from 'clsx';
 
 const links = [
-  { name: 'Essays', href: '/essays' },
   { name: 'Projects', href: '/projects' },
-  { name: 'Reading', href: '/recommended' },
-  { name: 'Travel', href: '/travel' },
+  { name: 'Reading', href: '/reading' },
+  { name: 'Writing', href: '/writing' },
 ];
 
 export default function Navbar() {
