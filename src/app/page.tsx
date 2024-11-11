@@ -42,7 +42,7 @@ export default function Home() {
           <br></br>
           <br></br>
 
-          Currently building {' '}
+          I'm currently building {' '}
           <a href={reschematicLink} target="_blank" className="text-blue-500 underline">
             <b>Reschematic</b>
           </a>
