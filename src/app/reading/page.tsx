@@ -24,9 +24,9 @@ const books = [
 
 export default function Recommended() {
   const sortedBooks = books.sort((a, b) => {
-    // Remove "The" before sorting.
-    const titleA = a.title.replace(/^The\s+/i, "");
-    const titleB = b.title.replace(/^The\s+/i, "");
+    // Remove leading "The" or "A" before sorting
+    const titleA = a.title.replace(/^(The|A)\s+/i, "");
+    const titleB = b.title.replace(/^(The|A)\s+/i, "");
     return titleA.localeCompare(titleB);
   });
 
