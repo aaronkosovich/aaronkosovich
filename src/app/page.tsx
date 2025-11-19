@@ -22,7 +22,7 @@ export default function Home() {
 
           Aaron runs <a href={reschematicLink} target="_blank" className="text-blue-500 underline">
             <b>Reschematic</b>
-          </a>, a platform that generates interactive cost-benefit analyses.
+          </a>, a platform for making interactive business cases.
 
           <br></br>
           <br></br>
